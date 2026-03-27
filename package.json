@@ -1,0 +1,36 @@
+{
+  "name": "ai-news-site",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev -p 3100",
+    "build": "next build",
+    "start": "next start -p 3100",
+    "generate": "tsx scripts/generate-now.ts",
+    "scheduler": "tsx scripts/scheduler.ts",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop all",
+    "pm2:logs": "pm2 logs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.5.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/react": "^19.2.14",
+    "autoprefixer": "^10.4.27",
+    "better-sqlite3": "^12.8.0",
+    "next": "^14.2.35",
+    "node-cron": "^4.2.1",
+    "pm2": "^6.0.14",
+    "postcss": "^8.5.8",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.19",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
